@@ -4,12 +4,15 @@ AUTOMATED MISSILE LAUNCHER
 
 
 TEAM NUMBER: - 5	
-User names:	Roll no.
-Sindhumathapati	521
-Nesargaonkar	513
-VivekVanaki	504
-Vishwachetan	545
+
+User names:	Roll no.   
+Sindhumathapati	521  
+Nesargaonkar	513   
+VivekVanaki	504   
+Vishwachetan	545  
+
 GUIDE: Manikanta sir	
+
 Table 1: usernames
 
 
@@ -30,58 +33,96 @@ PERTINENT INFORMATION
 
  
    Figure 1.1 automotive missile launcher [ 1]
+
 1]Information sources: -
+
 1.Wikipedia
+
 1.en.wikipedia.org/wiki/Guided_missiles
-Missile is a guided self-propelled system, as opposed to an unguided self-propelled munition. Missiles have four system components: targeting or missile guidance, flight system, engine, and warhead. All known existing missiles are designed to be propelled during powered flight by chemical reactions inside the engine. Non-self-propelled airborne explosive devices and usually have a shorter range than missiles
-2.en.wikipedia.org/wiki/Rocket_launche                                                                              A rocket launcher is a device that launches an unguided, rocket-propelled projectile. The term is used in reference to mechanisms that are portable and capable of being operated by an individual
+
+Missile is a guided self-propelled system, as opposed to an unguided self-propelled munition. Missiles have four system 
+
+components: targeting or missile guidance, flight system, engine, and warhead. All known existing missiles are designed to be propelled during powered flight by chemical reactions inside the engine. Non-self-propelled airborne explosive devices and usually have a shorter range than missiles
+
+2.en.wikipedia.org/wiki/Rocket_launche                                                                              A 
+
+rocket launcher is a device that launches an unguided, rocket-propelled projectile. The term is used in reference to mechanisms that are portable and capable of being operated by an individual
+
 3.http://en.m.wikipedia.org/wiki/T-64
 
 
 2.you tube
+
 3]http://youtu.be/MikDdTkkSJ8
+
 Description:  the projectile launcher can help us in experimenting and teaching the basic Newtonian physics.The energy in propellant system is converted into kinetic energy using a spring.
+
 4] http://youtu.be/hKG1zi2t5Cc
+
 Description:  the HIMARS is a rocket launcher with six rockets used by US Army .it is a vehicle of 5 tons and can launch the full line of ammunition that the MLRS.
 
 3.Journals and books: -
+
 1.US Guided Missiles
  
 Figure 1.2 US Guided Missile [2]
+
 Article title: The Definitive Reference Guide
+
 Author: -Bill Yenne
+
 Publications: -Crecy Publishing,2012
+
 Page no.: -10-30
+
 Yenne educates readers about the interaction and rivalry that pervaded the army, navy and air force during the development of these weapons. His description is both informative and useful in understanding the reasons for the various designations used prior to the eventual adaptions of missiles. 
 
+
 2.Missiles for all
+
 Article title: -the new global threat
+
 Author: -J. Oberg
+
 Page no.:17-35
+
 This book provides information about the components of missiles their subcomponents and devices which are used control them. It provides brief information about the principles and mechanisms of devices.
 
 3.American Missiles
+
 Article title: -The complete Smithsonian Field Guide
+
 Author: -Brian D. Nicklas
+
 Page no.: -45-56
  
    Figure 1.3 American missiles [3]
 
 The subjects range from the Matador (MGM-1) to the Extended Range Active Missile (RIM-174), and the book includes guided missiles, target drones, armed guided bombs thereby providing comprehensive coverage of the overall subject area. All missile types, i. e., surface-to surface, surface-to-air, air-to-surface, air-to-air, and underwater-to-surface, are included. In service and out of service missiles are addressed as are systems that were purely developmental and never entered service.
 
+
 4.HMMWV Humvee1980-2015
  
 Figure1.4HMMWV Humvee [4]
+
 Article title: - US Army tactical vehicle
+
 Author: Steven J Zalora
+
 Published in: -20-Jul- 2011
+
 Page no. 48-60
+
 The High Mobility Multipurpose Wheeled Vehicle (HMMWV; colloquial is a family of light, four -wheel drive, military trucks and utility vehicles.
+
 This book traces the development and use of Humvee and its variations, including the latest families of armored Humvees used in Iraq in 2003-05 and its adoptions in a peace keeping role the world over.
 
 5.Materials for Missile and spacecrafts
+
 Author: -Parker, Earl R.
+
 Vol.:41 Issue :1
+
 Published in: -1964
  
  Figure 1.5 journal review [5]
@@ -90,11 +131,17 @@ Published in: -1964
 
 
 2]Existing solutions: -
+
 Missile launching using electric forces
+
 Missile Launching using hydraulic forces
+
 Missile Launching using nuclear power
+
 Missile Launching using gun powder
+
 Missile Launching using fossil fuels
+
 Missile launching using chemicals
 Missile launching using restoring force (spring) 
  
@@ -102,30 +149,45 @@ Missile launching using restoring force (spring)
 
 
 3]DIY: -
+
 instructables.com
+
 1] The missile is launched with the power that is supplied by the stretched rubber band. main part of the gun is the ruler. the trigger is in the form of binder clip. To fire we just need to squeeze the clip which will let the pencil go and the rubber band which will force the pencil forward propelling it out of the gun.
  
 Figure 3.1 missile gun [7]
+
 2]This missile is based on Newtonian physics, which explains about the relationship between the velocity and the distance and how change in angle of the projectile effects the change in distance travelled by the object.
+
 Engineersgarage.com
 
  
  Figure 3.2 motors [8.1], actuators [8.2]
+
 1] The project is based on the demonstration of automatic missile launcher that sets missile to exact launching angle before it is actually launched or fired. It is usually set in vertical and horizontal plane. A micro stepping stepper motor is used to set the angle of the missile.              
+
 2] The project is based on demonstration of one military application in which the system automatically launches a missile when any object is detected and it comes within the range.it uses an ultrasonic sensor to detect any object. 
+
 Youtube.com
+
 1] http://youtu.be/p0WhB5eBLdM
 Description: the MLRS rockets are used by ground attack and have an automatic loading by a computer installed in the vehicle carrying the shuttle run.it is a self-propelled multiple rocket launcher and armored type of rocket artillery. 
+
 2]http://youtu.be/sPQlliNVvTl
 Description: this is the prototype of the rocket launcher .it has an electric igniter (torch lighter + electric spark generator) and it can be taken apart to modify.
+
 3]http://youtu.be/P2BN2kDD0fl
+
 4]http://youtu.be/MFngUMTHBR8
+
 Description:   objective of the missile is to automatically detect moving missile launcher and hit it  with the missile .
 velocity and distance and how change in angle of projectile effects the the change in the distance travelled by the object, it can also help us to understand that how elastic potential energy is This prototype can show the exact position of the enemy missile and send the signal to the base station.
+
 5]http://youtu.be/MikDdTkkSJ8
+
 Description:  the projectile launcher can help us in experimenting and teaching the basic Newtonian physics. the relationship between converted into kinetic energy using a spring.
 
 4]Components and Subcomponents of missile launcher: -
+
 Instead of solid steel,the new missile shells are made up of combination of metals and also an oxidizing agent is mixed in it. These oxidizing agents aid combustion by giving oxygen over to the combusting material.
 
 1. Engine and body: -
